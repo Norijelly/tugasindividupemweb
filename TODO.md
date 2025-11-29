@@ -1,0 +1,11 @@
+- [x] Edit app/Views/admin/v_login.php: Tambahkan form HTML login
+- [x] Edit app/Views/admin/v_register.php: Tambahkan form HTML register
+- [x] Edit app/Controllers/Login.php: Integrasikan UserModel untuk autentikasi
+- [x] Edit app/Controllers/Register.php: Integrasikan UserModel untuk penyimpanan
+- [x] Konfigurasi database (ubah ke root user)
+- [x] Jalankan server development
+- [x] Migrasi database berhasil (tabel users sudah ada)
+- [x] Seeding berhasil (user default dibuat)
+- [x] Tambahkan routes untuk login, register, dan dashboard
+- [x] Tambahkan session check di dashboard
+- [x] Test implementasi melalui browser (server berjalan di http://localhost:8080)
